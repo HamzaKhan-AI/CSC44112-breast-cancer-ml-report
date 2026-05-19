@@ -1,0 +1,5 @@
+Model,Mean CV F1-macro,CV Std
+Logistic Regression,0.9764,0.0106
+MLP Neural Network,0.9716,0.0096
+SVM,0.9669,0.016
+Random Forest,0.9602,0.0188

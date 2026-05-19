@@ -1,0 +1,3 @@
+Set,Samples,Malignant,Benign
+Training,455,170,285
+Testing,114,42,72

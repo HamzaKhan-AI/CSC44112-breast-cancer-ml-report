@@ -1,0 +1,6 @@
+Item,Value
+Dataset name,Breast Cancer Wisconsin Diagnostic Dataset
+Number of samples,569
+Number of numerical features,30
+Target classes,"malignant, benign"
+Source,sklearn.datasets.load_breast_cancer

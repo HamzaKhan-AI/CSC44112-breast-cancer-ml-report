@@ -1,0 +1,5 @@
+Criterion,Decision
+Primary concern,Avoiding missed malignant cases
+Performance priority,"Recall for malignant class, F1-score and ROC-AUC"
+Interpretability,Feature importance and coefficients used for explanation
+Selected model,Tuned SVM
